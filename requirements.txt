@@ -1,0 +1,67 @@
+# Core dependencies from pyproject.toml
+tzlocal>=5.3.1
+PySide6==6.8.2.1
+pyqtgraph>=0.13.7
+qdarkstyle>=3.2.3
+numpy>=2.2.3
+pandas>=2.2.3
+ta-lib>=0.6.4
+deap>=1.4.2
+pyzmq>=26.3.0
+plotly>=6.0.0
+tqdm>=4.67.1
+loguru>=0.7.3
+nbformat>=5.10.4
+
+# ML/AI dependencies (optional alpha module)
+polars>=1.26.0
+scipy>=1.15.2
+alphalens-reloaded>=0.4.5
+scikit-learn>=1.6.1
+lightgbm>=4.6.0
+torch>=2.6.0
+pyarrow>=19.0.1
+
+# Additional dependencies found in imports
+matplotlib>=3.5.0
+
+# Development dependencies
+pandas-stubs>=2.2.3.250308
+hatchling>=1.27.0
+babel>=2.17.0
+
+# Additional standard library modules used (for completeness)
+# These are part of Python standard library and don't need pip install:
+# - abc
+# - collections
+# - copy
+# - ctypes
+# - dataclasses
+# - datetime
+# - decimal
+# - enum
+# - functools
+# - importlib
+# - itertools
+# - json
+# - logging
+# - math
+# - multiprocessing
+# - os
+# - pathlib
+# - platform
+# - queue
+# - random
+# - shelve
+# - signal
+# - smtplib
+# - sys
+# - threading
+# - time
+# - traceback
+# - types
+# - typing
+# - webbrowser
+# - zoneinfo
+
+# Note: Some imports like '_collections_abc' are internal and not external packages
